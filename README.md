@@ -86,7 +86,7 @@ The solution provides:
 
 # Architecture Diagram
 
-![Architecture Diagram](screenshots/architecture.png)
+![Architecture](Screenshots/architecture.png)
 
 ---
 
@@ -242,15 +242,15 @@ The project successfully demonstrates:
 
 ## Docker Image Build
 
-![Docker Build](screenshots/docker-build-success.png)
+![Docker Build](Screenshots/docker-build-success.png)
 
 ## Running Docker Container
 
-![Container Running](screenshots/docker-container-running.png)
+![Container Running](Screenshots/docker-container-running.png)
 
 ## Portfolio Landing Page
 
-![Portfolio Homepage](screenshots/portfolio-homepage.png)
+![Portfolio Homepage](Screenshots/portfolio-homepage.png)
 
 ---
 
